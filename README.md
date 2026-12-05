@@ -1,12 +1,12 @@
 # CJ's FiveM Optimizer
 
-A simple Windows app for FiveM / GTA V RP. It turns your ENB and ReShade looks on and off, keeps a Mod Library with its own On/Off switch for every mod, and can run the usual performance tweaks (Optimize / Undo / RZ Mode / RP Mode).
+A simple Windows app for FiveM / GTA V RP. It turns your ENB, ReShade and QuantV looks on and off, keeps a Mod Library with its own On/Off switch for every mod, and can run the usual performance tweaks (Optimize / Undo / RZ Mode / RP Mode).
 
 Made by CJ (FALLRNR).
 
 ## Install (easiest)
 
-1. Download **FiveM-Optimizer-Setup-v1.8.1.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
+1. Download **FiveM-Optimizer-Setup-v1.8.2.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
 2. Double-click it.
 3. If Windows SmartScreen says "Windows protected your PC", click **More info** → **Run anyway**.
 4. The setup installs to your user folder (no admin), puts shortcuts on the Desktop and Start Menu, and opens the app.
@@ -17,7 +17,7 @@ To remove it: Windows Settings → Apps → CJ's FiveM Optimizer → Uninstall (
 
 ## Zip install (optional)
 
-You can still download **FiveM-Optimizer-v1.8.1.zip**, Extract All, and run `FiveM-Optimizer.exe`.
+You can still download **FiveM-Optimizer-v1.8.2.zip**, Extract All, and run `FiveM-Optimizer.exe`.
 
 ## Updates
 
@@ -30,6 +30,16 @@ ENB is made by Boris Vorontsov and is **not** included. Get it yourself from [en
 ## ReShade
 
 ReShade 6.8.0 is built into the app. Effects come from the official [crosire/reshade-shaders](https://github.com/crosire/reshade-shaders) GitHub pack. See `bundled/reshade/LICENSE-ReShade.txt` (BSD 3-Clause, © crosire).
+
+## Big graphics packs
+
+Packs of any size work (tested with a 5 GB pack). Drop the .zip, .rar, .7z or folder on the app. Big files are copied and checked in pieces, so memory stays low. If a .rar or .7z needs it, the app gets the official 7-Zip from [7-zip.org](https://www.7-zip.org/) once by itself (7-Zip © Igor Pavlov, GNU LGPL + unRAR license). If your disk is too full, it tells you how much space it needs.
+
+## QuantV
+
+QuantV is a **paid** mod made by Quant Mods. It is **not** included and the app never downloads it for you. Get it from the official [QuantV Patreon](https://www.patreon.com/c/QuantV/home).
+
+QuantV has a **FiveM edition** (aQuantV.rpf + QuantV.addon). Turn the **QuantV** switch on: it opens the Patreon page once, then when your QuantV download lands in Downloads (or you pick or drop it) the app installs it into FiveM by itself, picks the right ReShade for your GPU, and runs a self-check. Off puts FiveM back the way it was. The story-mode edition (OpenIV .oiv) does not work in FiveM, and the app tells you so. QuantV needs DirectX 11 with Shader Quality and Post FX maxed; the app warns you but does not change your game settings.
 
 ## Safety
 
