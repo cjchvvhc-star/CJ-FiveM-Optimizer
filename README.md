@@ -39,7 +39,7 @@ Packs of any size work (tested with a 5 GB pack). Drop the .zip, .rar, .7z or fo
 
 QuantV is a **paid** mod made by Quant Mods. It is **not** included and the app never downloads it for you. Get it from the official [QuantV Patreon](https://www.patreon.com/c/QuantV/home).
 
-QuantV has a **FiveM edition** (aQuantV.rpf + QuantV.addon). Turn the **QuantV** switch on: it opens the Patreon page once, then when your QuantV download lands in Downloads (or you pick or drop it) the app installs it into FiveM by itself, picks the right ReShade for your GPU, and runs a self-check. Off puts FiveM back the way it was. The story-mode edition (OpenIV .oiv) does not work in FiveM, and the app tells you so. QuantV needs DirectX 11 with Shader Quality and Post FX maxed; the app warns you but does not change your game settings.
+QuantV has a **FiveM edition** (aQuantV.rpf + QuantV.addon). Turn the **QuantV** switch on: it opens the Patreon page once, then when your QuantV download lands in Downloads (or you pick or drop it) the app installs it into FiveM by itself, picks the right ReShade for your GPU, and runs a self-check. If a graphics pack you add already has QuantV inside (QuantV.addon + aQuantV.rpf), the app saves that copy and uses it from then on, so there is no Patreon step. Off puts FiveM back the way it was. The story-mode edition (OpenIV .oiv) does not work in FiveM, and the app tells you so. QuantV needs DirectX 11 with Shader Quality and Post FX maxed; the app warns you but does not change your game settings.
 
 ## Safety
 
