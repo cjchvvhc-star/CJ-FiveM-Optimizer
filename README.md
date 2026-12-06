@@ -6,7 +6,7 @@ Made by CJ (FALLRNR).
 
 ## Install (easiest)
 
-1. Download **FiveM-Optimizer-Setup-v1.8.2.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
+1. Download **FiveM-Optimizer-Setup-v1.8.3.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
 2. Double-click it.
 3. If Windows SmartScreen says "Windows protected your PC", click **More info** → **Run anyway**.
 4. The setup installs to your user folder (no admin), puts shortcuts on the Desktop and Start Menu, and opens the app.
@@ -17,7 +17,7 @@ To remove it: Windows Settings → Apps → CJ's FiveM Optimizer → Uninstall (
 
 ## Zip install (optional)
 
-You can still download **FiveM-Optimizer-v1.8.2.zip**, Extract All, and run `FiveM-Optimizer.exe`.
+You can still download **FiveM-Optimizer-v1.8.3.zip**, Extract All, and run `FiveM-Optimizer.exe`.
 
 ## Updates
 
