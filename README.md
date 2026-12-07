@@ -6,7 +6,7 @@ Made by CJ (FALLRNR).
 
 ## Install (easiest)
 
-1. Download **FiveM-Optimizer-Setup-v1.8.4.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
+1. Download **FiveM-Optimizer-Setup-v1.9.9.exe** from the latest [Release](https://github.com/cjchvvhc-star/CJ-FiveM-Optimizer/releases/latest).
 2. Double-click it.
 3. If Windows SmartScreen says "Windows protected your PC", click **More info** → **Run anyway**.
 4. The setup installs to your user folder (no admin), puts shortcuts on the Desktop and Start Menu, and opens the app.
@@ -17,17 +17,15 @@ To remove it: Windows Settings → Apps → CJ's FiveM Optimizer → Uninstall (
 
 ## Zip install (optional)
 
-You can still download **FiveM-Optimizer-v1.8.4.zip**, Extract All, and run `FiveM-Optimizer.exe`.
+You can still download **FiveM-Optimizer-v1.9.9.zip**, Extract All, and run `FiveM-Optimizer.exe`.
 
-## What's new in v1.8.4
+## What's new in v1.9.9
 
-- **Revert to Base** button on the Graphics page: one click (and one Yes) turns every mod off and puts FiveM back to clean vanilla. Nothing is deleted, and **Undo revert** puts it all back.
-- **Remove** now works for packs that only have mods, and takes out exactly that pack's files.
-- **Delete** on a pack that is still in FiveM asks to take its files out first.
-- ReShade "missing files" fixed (a saved ReShade copy without dxgi.dll is repaired by itself).
-- Turning QuantV/ReShade off, switching ENB, or applying a pack no longer turns the others off.
-- Applying a pack again skips files that are already the same (no extra multi-GB backup).
-- Blood mods like "capgods bluhd mod" are sorted into Effects.
+- New seven-tab layout: **Home, Boost, Graphics, Looks, Health, History, Settings**.
+- **Pack On** turns on the pack's own ENB and ReShade look; **Pack Off** turns it off again, and both can be undone from History.
+- **FPS doctor** and **What loaded last time?** (reads FiveM's own log and says in plain words what loaded).
+- Safer Undo: the CitizenFX.ini ReShade line is only removed when this app added it.
+- Many fixes: packs sharing ENB files keep their own settings, two packs with the same ReShade preset both keep it, turning a pack off and on no longer loses the ENB/ReShade files, your own ReShade comes back exactly as it was, a real ENB download is detected again, and more.
 
 ## Updates
 
